@@ -102,12 +102,13 @@ const sualih = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sualihh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sualihh&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sualihh&theme=tokyonight" width="100%" alt="Profile Details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sualihh&theme=tokyonight" height="165" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sualihh&theme=tokyonight" height="165" alt="Top Languages" />
 
 <img width="82%" src="https://streak-stats.demolab.com?user=sualihh&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Contribution Streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sualihh&bg_color=0D1117&color=38BDF8&line=1E3A8A&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
 
 </div>
 

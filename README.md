@@ -102,8 +102,6 @@ const sualih = {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sualihh&theme=tokyonight" width="100%" alt="Profile Details" />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sualihh&theme=tokyonight" height="165" alt="GitHub Stats" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sualihh&theme=tokyonight" height="165" alt="Top Languages" />
 

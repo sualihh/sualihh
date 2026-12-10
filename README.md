@@ -1,153 +1,68 @@
 <div align="center">
-
-# 👋 Hi, I'm Sualih Mohammed
-
-### Full-Stack Developer • Software Engineering Student • Product Builder
-
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=120&text=Sualih%20Mohammed&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Sualih Mohammed" />
+ 
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer;Full-Stack+Developer;Web+%26+Mobile+Applications;Backend+%26+Database+Engineering;Business+Systems+%26+Automation" alt="Typing animation" />
+ 
+I build web and mobile applications, scalable backend systems, and software for real business needs.
+ 
+<a href="https://sualih.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/sualihh"><img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Based_in-Ethiopia-0F172A?style=flat-square" alt="Location" />
+ 
+</div>
+ 
 <br />
-
-<a href="https://sualih.vercel.app/">
-🌐 Portfolio
-</a>
-&nbsp; • &nbsp;
-<a href="https://github.com/sualihh">
-💻 GitHub
-</a>
-
+ 
+### About
+ 
+Software Engineering student and full-stack developer working across the full product lifecycle: interface design, backend architecture, database modeling, and workflow automation. My focus is practical software that solves real problems, especially business systems such as ERP and POS platforms.
+ 
+<br />
+ 
+### Tech Stack
+ 
+| | |
+|:---|:---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" height="36" alt="Frontend" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react" height="36" alt="React Native" /> &nbsp; React Native · Expo |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="36" alt="Backend" /> &nbsp; REST APIs · JWT · RBAC |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite,prisma" height="36" alt="Databases" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" height="36" alt="Tools" /> |
+| **Automation** | n8n · Make.com · API Integration |
+ 
+<br />
+ 
+### Focus Areas
+ 
+- **Full-Stack Development** — modern frontends backed by robust, secure APIs
+- **Business Software** — ERP, POS, and management systems
+- **Database Engineering** — data modeling, schema design, and optimization
+- **Workflow Automation** — streamlining business processes with n8n and Make
+- **AI Integration** — bringing intelligent features into real applications
+ 
+<br />
+ 
+### GitHub Activity
+ 
+<div align="center">
+ 
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=sualihh&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide_title=true" alt="GitHub Stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sualihh&layout=compact&theme=github_dark&hide_border=true&langs_count=6&hide_title=true" alt="Top Languages" />
+ 
 <br /><br />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=22D3EE&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Business+Software;Turning+Ideas+Into+Products;Always+Learning%2C+Always+Building" alt="Typing SVG" />
-
+ 
+<img width="80%" src="https://streak-stats.demolab.com?user=sualihh&theme=github-dark-blue&hide_border=true&background=0D1117" alt="Contribution Streak" />
+ 
 </div>
-
-
-## 🛠️ Technologies
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
-</p>
-
-### Mobile
-
-<p>
-<img src="https://skillicons.dev/icons?i=react" />
-</p>
-
-**React Native • Expo**
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
-
-**REST APIs**
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite,prisma" />
-</p>
-
-**MongoDB • PostgreSQL • SQLite • Prisma**
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" />
-</p>
-
-**Clerk • JWT • Role-Based Access Control**
-
----
-
-## 🚀 Things I Build
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏢 Business Systems
-
-Management software designed around real business workflows.
-
-</td>
-<td width="50%">
-
-### 📦 POS & Inventory
-
-Tools for products, stock, sales, customers, and business operations.
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### 🏨 Industry Platforms
-
-Hotel, healthcare, dental, and other specialized management systems.
-
-</td>
-<td>
-
-### 📱 Web & Mobile Apps
-
-Modern applications with responsive interfaces and reliable backends.
-
-</td>
-</tr>
-</table>
-
----
-
-
-## 📈 GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sualihh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sualihh&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
+ 
 <br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sualihh&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
----
-
-
-> **Learn deeply. Build consistently. Solve real problems.**
-
----
-
-## 🤝 Let's Connect
-
+ 
 <div align="center">
-
-<a href="https://github.com/sualihh">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://sualihh-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
-
+ 
+<sub>Learn deeply · Build consistently · Create meaningful solutions</sub>
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3a8a,100:0f172a&height=6&animation=twinkling" width="100%" alt="" />
+ 
 </div>
-
-<br />
-
-<div align="center">
-
-### 🇪🇹 Building from Ethiopia. 🌍 Thinking beyond borders.
-
-⭐ If you find something useful here, feel free to explore my projects.
-
-</div>
+ 

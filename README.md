@@ -7,7 +7,6 @@
 
 <br />
 
-<a href="https://sualih.vercel.app"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Portfolio" /></a>
 <a href="https://github.com/sualihh?tab=followers"><img src="https://img.shields.io/github/followers/sualihh?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=38BDF8&labelColor=0F172A" alt="Followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=sualihh&style=for-the-badge&color=38BDF8&label=VIEWS&labelColor=0F172A" alt="Profile views" />
 <img src="https://img.shields.io/badge/Open_to_Work-22C55E?style=for-the-badge&labelColor=0F172A" alt="Open to work" />
@@ -129,7 +128,7 @@ const sualih = {
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&height=36&lines=Let's+build+something+great+together;Open+to+collaborations+%26+freelance+work" alt="Let's connect" />
 
-<a href="https://sualih.vercel.app"><img src="https://img.shields.io/badge/Visit_Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/sualihh"><img src="https://img.shields.io/badge/Follow_on_GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
